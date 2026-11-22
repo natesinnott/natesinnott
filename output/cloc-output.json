@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
-  "cloc_version"       : "1.98",
-  "elapsed_seconds"    : 0.744441032409668,
-  "n_files"            : 1770,
-  "n_lines"            : 317146,
-  "files_per_second"   : 2377.62283772929,
-  "lines_per_second"   : 426018.967511014,
+  "cloc_version"       : "2.06",
+  "elapsed_seconds"    : 0.866766929626465,
+  "n_files"            : 1772,
+  "n_lines"            : 317655,
+  "files_per_second"   : 2044.37887444973,
+  "lines_per_second"   : 366482.602349508,
   "report_file"        : "../output/cloc-output.json"},
 "TypeScript" :{
   "nFiles": 1111,
@@ -32,6 +32,11 @@
   "blank": 125,
   "comment": 131,
   "code": 851},
+"Prisma Schema" :{
+  "nFiles": 2,
+  "blank": 81,
+  "comment": 9,
+  "code": 419},
 "Bourne Shell" :{
   "nFiles": 4,
   "blank": 30,
@@ -48,7 +53,7 @@
   "comment": 0,
   "code": 43},
 "SUM": {
-  "blank": 36868,
-  "comment": 68327,
-  "code": 211951,
-  "nFiles": 1770} }
+  "blank": 36949,
+  "comment": 68336,
+  "code": 212370,
+  "nFiles": 1772} }
